@@ -363,7 +363,9 @@
   list-style: inherit;
 }
 
-.search-v26 .search-v26-type__wrapper .search-v26__filters__CTA-link:hover {
+.search-v26 .search-v26-type__wrapper .search-v26__filters__CTA-link:hover,
+.search-v26 .search-v26-type__wrapper .search-v26__filters__CTA-link:focus,
+.search-v26 .search-v26-type__wrapper .search-v26__filters__CTA-link:active {
   font-weight: 600;
   background-color: #b9b9c0;
 }
