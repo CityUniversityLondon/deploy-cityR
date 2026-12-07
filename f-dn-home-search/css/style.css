@@ -31664,51 +31664,36 @@ fieldset {
     outline-style: solid;
     outline-width: .125rem; }
 
-.search-v26 .search-v26-type__wrapper {
-  height: -webkit-fit-content;
-  height: -moz-fit-content;
-  height: fit-content;
-  position: relative;
-  padding-right: 2rem; }
-  .search-v26 .search-v26-type__wrapper a {
-    background-color: initial;
-    background-image: initial;
-    -webkit-background-size: initial initial;
-            background-size: initial;
-    border-bottom-color: initial;
-    border-bottom-style: none;
-    border-bottom-width: 0;
-    color: initial;
-    cursor: pointer;
-    outline-color: initial;
-    outline-offset: 0;
-    outline-style: none;
-    outline-width: 0;
-    text-decoration: none;
-    text-align: inherit;
-    font-weight: inherit;
-    list-style: inherit;
-    color: #FFFFFF; }
-    @media (hover: hover) {
-      .search-v26 .search-v26-type__wrapper a:hover {
-        background-color: initial;
-        background-image: initial;
-        -webkit-background-size: initial initial;
-                background-size: initial;
-        border-bottom-color: initial;
-        border-bottom-style: none;
-        border-bottom-width: 0;
-        color: initial;
-        cursor: pointer;
-        outline-color: initial;
-        outline-offset: 0;
-        outline-style: none;
-        outline-width: 0;
-        text-decoration: none;
-        text-align: inherit;
-        font-weight: inherit;
-        list-style: inherit; } }
-    .search-v26 .search-v26-type__wrapper a:focus, .search-v26 .search-v26-type__wrapper a:active {
+.search-v26 .search-v26-type__wrapper .search-v26__filters__CTA-link {
+  background-color: initial;
+  background-image: initial;
+  -webkit-background-size: initial initial;
+          background-size: initial;
+  border-bottom-color: initial;
+  border-bottom-style: none;
+  border-bottom-width: 0;
+  color: initial;
+  cursor: pointer;
+  outline-color: initial;
+  outline-offset: 0;
+  outline-style: none;
+  outline-width: 0;
+  text-decoration: none;
+  text-align: inherit;
+  font-weight: inherit;
+  list-style: inherit;
+  display: block;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+  font-weight: 600;
+  padding: 1.5rem 3.5rem;
+  -webkit-transition: background-color .6s;
+  transition: background-color .6s;
+  border: solid 0.0625rem #d4d4d8;
+  color: #d4d4d8; }
+  @media (hover: hover) {
+    .search-v26 .search-v26-type__wrapper .search-v26__filters__CTA-link:hover {
       background-color: initial;
       background-image: initial;
       -webkit-background-size: initial initial;
@@ -31725,18 +31710,33 @@ fieldset {
       text-decoration: none;
       text-align: inherit;
       font-weight: inherit;
-      list-style: inherit; }
-    .search-v26 .search-v26-type__wrapper a:hover, .search-v26 .search-v26-type__wrapper a:focus, .search-v26 .search-v26-type__wrapper a:active {
-      color: #FFFFFF; }
-    .search-v26 .search-v26-type__wrapper a:focus, .search-v26 .search-v26-type__wrapper a:active {
-      background-color: #FFFFFF;
-      color: #0c0c0e;
-      outline-color: #FFFFFF;
-      outline-offset: .1875rem;
-      outline-style: solid;
-      outline-width: .125rem; }
-    .search-v26 .search-v26-type__wrapper a:hover {
-      text-decoration: underline; }
+      list-style: inherit; } }
+  .search-v26 .search-v26-type__wrapper .search-v26__filters__CTA-link:focus, .search-v26 .search-v26-type__wrapper .search-v26__filters__CTA-link:active {
+    background-color: initial;
+    background-image: initial;
+    -webkit-background-size: initial initial;
+            background-size: initial;
+    border-bottom-color: initial;
+    border-bottom-style: none;
+    border-bottom-width: 0;
+    color: initial;
+    cursor: pointer;
+    outline-color: initial;
+    outline-offset: 0;
+    outline-style: none;
+    outline-width: 0;
+    text-decoration: none;
+    text-align: inherit;
+    font-weight: inherit;
+    list-style: inherit; }
+  .search-v26 .search-v26-type__wrapper .search-v26__filters__CTA-link:hover {
+    font-weight: 600;
+    background-color: #b9b9c0; }
+  .search-v26 .search-v26-type__wrapper .search-v26__filters__CTA-link:focus {
+    outline-color: #d4d4d8;
+    outline-offset: .1875rem;
+    outline-style: solid;
+    outline-width: .125rem; }
 
 .search-v26 .fa-angle-down {
   position: absolute;
